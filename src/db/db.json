@@ -1,0 +1,626 @@
+{
+  "resumes": [
+    {
+      "id": "1",
+      "title": "Senior Product Designer",
+      "userName": "Jonathan Doe",
+      "updatedAt": "Updated 29 December, 2025, 10:45 AM",
+      "jobTarget": "Senior Product Designer",
+      "location": "San Francisco, United States",
+      "profileSnippet": "Passionate entry-level marketer in the tech industry who can turn ideas into compelling narratives to drive growth and success..."
+    },
+    {
+      "id": "2",
+      "title": "UI/UX Designer",
+      "userName": "Sarah Smith",
+      "updatedAt": "Updated 28 December, 2025, 3:20 PM",
+      "jobTarget": "UI/UX Designer",
+      "location": "New York, USA",
+      "profileSnippet": "Creative designer with 5+ years experience in crafting user-centered digital experiences..."
+    },
+    {
+      "id": "1",
+      "personal": {
+        "jobTarget": "sdfghj",
+        "firstName": "Jonathan",
+        "lastName": "Doe",
+        "email": "jonathan.doe@example.com",
+        "phone": "+1 (555) 000-0000",
+        "linkedin": "linkedin.com/in/username",
+        "country": "United States",
+        "city": "San Francisco",
+        "postalCode": "94105"
+      },
+      "profile": "asdfghj",
+      "skills": [],
+      "languages": [],
+      "experience": [],
+      "projects": [],
+      "title": "Senior Product Designer",
+      "userName": "Jonathan Doe",
+      "updatedAt": "Updated 29 December, 2025, 10:45 AM",
+      "jobTarget": "Senior Product Designer",
+      "location": "San Francisco, United States",
+      "profileSnippet": "Passionate entry-level marketer in the tech industry who can turn ideas into compelling narratives to drive growth and success..."
+    },
+    {
+      "id": "0b7b",
+      "personal": {
+        "jobTarget": "asda",
+        "firstName": "Aditya",
+        "lastName": "jain",
+        "email": "yourname@email.com",
+        "phone": "+91 9399",
+        "linkedin": "Linkedin / Website",
+        "country": "City (State), Country",
+        "city": "",
+        "postalCode": ""
+      },
+      "profile": "To obtain an entry-level position in the business industry where I can utilize my skills and knowledge to contribute to the growth and success of the company.",
+      "skills": [
+        {
+          "category": "Digital marketing",
+          "items": "SM Management"
+        },
+        {
+          "category": "",
+          "items": "Communication"
+        },
+        {
+          "category": "",
+          "items": "Teamwork & Collaboration"
+        },
+        {
+          "category": "",
+          "items": "Adaptability"
+        },
+        {
+          "category": "",
+          "items": "Problem-solving"
+        },
+        {
+          "category": "",
+          "items": "Time management"
+        },
+        {
+          "category": "",
+          "items": "Organization"
+        },
+        {
+          "category": "",
+          "items": "Attention-to-detail"
+        },
+        {
+          "category": "Leadership",
+          "items": "Microsoft Office"
+        },
+        {
+          "category": "",
+          "items": "Google Suite"
+        },
+        {
+          "category": "",
+          "items": "Notion"
+        },
+        {
+          "category": "",
+          "items": "CRM systems"
+        },
+        {
+          "category": "",
+          "items": "Asana & Trello"
+        },
+        {
+          "category": "",
+          "items": "Mailchimp"
+        },
+        {
+          "category": "",
+          "items": "Canva Design tool"
+        },
+        {
+          "category": "",
+          "items": "Photoshop"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's of Arts in Business Studies",
+          "school": "University Name, City, CGPA (optional)",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Conducted final semester research project in a group of four on \"The Impact of Mobile Technologies on Consumer Buying Behavior in eCommerce.\"",
+            "Researched and proposed an idea called \"Recylo - Your own City Cleaning App\" to solve Karachi's litter problem as a part of our project management course project."
+          ]
+        },
+        {
+          "degree": "Pre-Engineering",
+          "school": "High School, City (Country) - 78%, A Grade",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Elected by classmates to become a class representative to assist teachers and enhance student's experience.",
+            "Organized, co-led and managed a team of 10 players for a cricket match."
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Collaborated with developer to lead the redesign of their project management tool, resulting a increase in overall user engagement, satisfaction and a timely delivery."
+          ]
+        },
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Led user research efforts and helped the team conduct surveys using Google Forms to understand problems and needs of users, resulting a 25% decrease in the project cost."
+          ]
+        },
+        {
+          "title": "Volunteer - activity",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Volunteered as a mentor for a local coding bootcamp, helping 10+ students to learn web development and enhancing their technical skills."
+          ]
+        }
+      ],
+      "projects": [],
+      "certifications": [
+        "Become a Product Manager (04/2021)",
+        "Design Thinking: Understanding the Process (03/2021)"
+      ],
+      "languages": [
+        "Sindhi (Native)",
+        "Urdu (Native)",
+        "English (Fluent)"
+      ],
+      "hobbies": "Entrepreneurship & Startups, IT & Tech, Marketing, Product Development, No-Code, Arts & Design, Music, Traveling, Reading, Gaming, Community Building"
+    },
+    {
+      "id": "6e92",
+      "personal": {
+        "jobTarget": "",
+        "firstName": "Aditya",
+        "lastName": "jain",
+        "email": "yourname@email.com",
+        "phone": "+91 9399",
+        "linkedin": "Linkedin / Website",
+        "country": "City (State), Country",
+        "city": "Sironj",
+        "postalCode": "464228"
+      },
+      "profile": "To obtain an entry-level position in the business industry where I can utilize my skills and knowledge to contribute to the growth and success of the company.",
+      "skills": [
+        {
+          "category": "Digital marketing",
+          "items": "SM Management"
+        },
+        {
+          "category": "",
+          "items": "Communication"
+        },
+        {
+          "category": "",
+          "items": "Teamwork & Collaboration"
+        },
+        {
+          "category": "",
+          "items": "Adaptability"
+        },
+        {
+          "category": "",
+          "items": "Problem-solving"
+        },
+        {
+          "category": "",
+          "items": "Time management"
+        },
+        {
+          "category": "",
+          "items": "Organization"
+        },
+        {
+          "category": "",
+          "items": "Attention-to-detail"
+        },
+        {
+          "category": "Leadership",
+          "items": "Microsoft Office"
+        },
+        {
+          "category": "",
+          "items": "Google Suite"
+        },
+        {
+          "category": "",
+          "items": "Notion"
+        },
+        {
+          "category": "",
+          "items": "CRM systems"
+        },
+        {
+          "category": "",
+          "items": "Asana & Trello"
+        },
+        {
+          "category": "",
+          "items": "Mailchimp"
+        },
+        {
+          "category": "",
+          "items": "Canva Design tool"
+        },
+        {
+          "category": "",
+          "items": "Photoshop"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's of Arts in Business Studies",
+          "school": "University Name, City, CGPA (optional)",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Conducted final semester research project in a group of four on \"The Impact of Mobile Technologies on Consumer Buying Behavior in eCommerce.\"",
+            "Researched and proposed an idea called \"Recylo - Your own City Cleaning App\" to solve Karachi's litter problem as a part of our project management course project."
+          ]
+        },
+        {
+          "degree": "Pre-Engineering",
+          "school": "High School, City (Country) - 78%, A Grade",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Elected by classmates to become a class representative to assist teachers and enhance student's experience.",
+            "Organized, co-led and managed a team of 10 players for a cricket match."
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Collaborated with developer to lead the redesign of their project management tool, resulting a increase in overall user engagement, satisfaction and a timely delivery."
+          ]
+        },
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Led user research efforts and helped the team conduct surveys using Google Forms to understand problems and needs of users, resulting a 25% decrease in the project cost."
+          ]
+        },
+        {
+          "title": "Volunteer - activity",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Volunteered as a mentor for a local coding bootcamp, helping 10+ students to learn web development and enhancing their technical skills."
+          ]
+        }
+      ],
+      "projects": [],
+      "certifications": [
+        "Become a Product Manager (04/2021)",
+        "Design Thinking: Understanding the Process (03/2021)"
+      ],
+      "languages": [
+        "Sindhi (Native)",
+        "Urdu (Native)",
+        "English (Fluent)"
+      ],
+      "hobbies": "Entrepreneurship & Startups, IT & Tech, Marketing, Product Development, No-Code, Arts & Design, Music, Traveling, Reading, Gaming, Community Building"
+    },
+    {
+      "id": "fce0",
+      "personal": {
+        "jobTarget": "",
+        "firstName": "Full",
+        "lastName": "Name",
+        "email": "yourname@email.com",
+        "phone": "+92 301 XXXXXXX",
+        "linkedin": "Linkedin / Website",
+        "country": "City (State), Country",
+        "city": "",
+        "postalCode": ""
+      },
+      "profile": "To obtain an entry-level position in the business industry where I can utilize my skills and knowledge to contribute to the growth and success of the company.",
+      "skills": [
+        {
+          "category": "Digital marketing",
+          "items": "SM Management"
+        },
+        {
+          "category": "",
+          "items": "Communication"
+        },
+        {
+          "category": "",
+          "items": "Teamwork & Collaboration"
+        },
+        {
+          "category": "",
+          "items": "Adaptability"
+        },
+        {
+          "category": "",
+          "items": "Problem-solving"
+        },
+        {
+          "category": "",
+          "items": "Time management"
+        },
+        {
+          "category": "",
+          "items": "Organization"
+        },
+        {
+          "category": "",
+          "items": "Attention-to-detail"
+        },
+        {
+          "category": "Leadership",
+          "items": "Microsoft Office"
+        },
+        {
+          "category": "",
+          "items": "Google Suite"
+        },
+        {
+          "category": "",
+          "items": "Notion"
+        },
+        {
+          "category": "",
+          "items": "CRM systems"
+        },
+        {
+          "category": "",
+          "items": "Asana & Trello"
+        },
+        {
+          "category": "",
+          "items": "Mailchimp"
+        },
+        {
+          "category": "",
+          "items": "Canva Design tool"
+        },
+        {
+          "category": "",
+          "items": "Photoshop"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's of Arts in Business Studies",
+          "school": "University Name, City, CGPA (optional)",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Conducted final semester research project in a group of four on \"The Impact of Mobile Technologies on Consumer Buying Behavior in eCommerce.\"",
+            "Researched and proposed an idea called \"Recylo - Your own City Cleaning App\" to solve Karachi's litter problem as a part of our project management course project."
+          ]
+        },
+        {
+          "degree": "Pre-Engineering",
+          "school": "High School, City (Country) - 78%, A Grade",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Elected by classmates to become a class representative to assist teachers and enhance student's experience.",
+            "Organized, co-led and managed a team of 10 players for a cricket match."
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Collaborated with developer to lead the redesign of their project management tool, resulting a increase in overall user engagement, satisfaction and a timely delivery."
+          ]
+        },
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Led user research efforts and helped the team conduct surveys using Google Forms to understand problems and needs of users, resulting a 25% decrease in the project cost."
+          ]
+        },
+        {
+          "title": "Volunteer - activity",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Volunteered as a mentor for a local coding bootcamp, helping 10+ students to learn web development and enhancing their technical skills."
+          ]
+        }
+      ],
+      "projects": [],
+      "certifications": [
+        "Become a Product Manager (04/2021)",
+        "Design Thinking: Understanding the Process (03/2021)"
+      ],
+      "languages": [
+        "Sindhi (Native)",
+        "Urdu (Native)",
+        "English (Fluent)"
+      ],
+      "hobbies": "Entrepreneurship & Startups, IT & Tech, Marketing, Product Development, No-Code, Arts & Design, Music, Traveling, Reading, Gaming, Community Building"
+    },
+    {
+      "id": "a09a",
+      "personal": {
+        "jobTarget": "",
+        "firstName": "aditya",
+        "lastName": "jain",
+        "email": "adityajainghetal@gmail.com",
+        "phone": "+92 301 XXXXXXX",
+        "linkedin": "Linkedin / Website",
+        "country": "City (State), Country",
+        "city": "",
+        "postalCode": ""
+      },
+      "profile": "To obtain an entry-level position in the business industry where I can utilize my skills and knowledge to contribute to the growth and success of the company.",
+      "skills": [
+        {
+          "category": "Digital marketing",
+          "items": "SM Management"
+        },
+        {
+          "category": "",
+          "items": "Communication"
+        },
+        {
+          "category": "",
+          "items": "Teamwork & Collaboration"
+        },
+        {
+          "category": "",
+          "items": "Adaptability"
+        },
+        {
+          "category": "",
+          "items": "Problem-solving"
+        },
+        {
+          "category": "",
+          "items": "Time management"
+        },
+        {
+          "category": "",
+          "items": "Organization"
+        },
+        {
+          "category": "",
+          "items": "Attention-to-detail"
+        },
+        {
+          "category": "Leadership",
+          "items": "Microsoft Office"
+        },
+        {
+          "category": "",
+          "items": "Google Suite"
+        },
+        {
+          "category": "",
+          "items": "Notion"
+        },
+        {
+          "category": "",
+          "items": "CRM systems"
+        },
+        {
+          "category": "",
+          "items": "Asana & Trello"
+        },
+        {
+          "category": "",
+          "items": "Mailchimp"
+        },
+        {
+          "category": "",
+          "items": "Canva Design tool"
+        },
+        {
+          "category": "",
+          "items": "Photoshop"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's of Arts in Business Studies",
+          "school": "University Name, City, CGPA (optional)",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Conducted final semester research project in a group of four on \"The Impact of Mobile Technologies on Consumer Buying Behavior in eCommerce.\"",
+            "Researched and proposed an idea called \"Recylo - Your own City Cleaning App\" to solve Karachi's litter problem as a part of our project management course project."
+          ]
+        },
+        {
+          "degree": "Pre-Engineering",
+          "school": "High School, City (Country) - 78%, A Grade",
+          "date": "(Start date) - (End date)",
+          "bullets": [
+            "Elected by classmates to become a class representative to assist teachers and enhance student's experience.",
+            "Organized, co-led and managed a team of 10 players for a cricket match."
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Collaborated with developer to lead the redesign of their project management tool, resulting a increase in overall user engagement, satisfaction and a timely delivery."
+          ]
+        },
+        {
+          "title": "Role - Project name",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Led user research efforts and helped the team conduct surveys using Google Forms to understand problems and needs of users, resulting a 25% decrease in the project cost."
+          ]
+        },
+        {
+          "title": "Volunteer - activity",
+          "subtitle": "(month) (year) - City, Country",
+          "bullets": [
+            "Volunteered as a mentor for a local coding bootcamp, helping 10+ students to learn web development and enhancing their technical skills."
+          ]
+        }
+      ],
+      "projects": [],
+      "certifications": [
+        "Become a Product Manager (04/2021)",
+        "Design Thinking: Understanding the Process (03/2021)"
+      ],
+      "languages": [
+        "Sindhi (Native)",
+        "Urdu (Native)",
+        "English (Fluent)"
+      ],
+      "hobbies": "Entrepreneurship & Startups, IT & Tech, Marketing, Product Development, No-Code, Arts & Design, Music, Traveling, Reading, Gaming, Community Building"
+    }
+  ],
+  "resumeData": {
+    "1": {
+      "personal": {
+        "jobTarget": "Senior Product Designer",
+        "firstName": "Jonathan",
+        "lastName": "Doe",
+        "email": "jonathan.doe@example.com",
+        "phone": "+1 (555) 000-0000",
+        "linkedin": "linkedin.com/in/jonathandoe",
+        "country": "United States",
+        "city": "San Francisco",
+        "postalCode": "94105"
+      },
+      "profile": "Passionate entry-level marketer in the tech industry who can turn ideas into compelling narratives to drive growth and success of the company...",
+      "skills": [
+        {
+          "category": "Digital Marketing",
+          "items": "SEO, SEM, Content Creation"
+        },
+        {
+          "category": "Technical Skills",
+          "items": "Figma, Sketch, Adobe XD"
+        }
+      ],
+      "languages": [
+        "English - Native",
+        "Spanish - Fluent"
+      ],
+      "experience": [
+        {
+          "title": "Pre-Engineering",
+          "description": "Designed the visual identity for City College's 70% Growth Campaign..."
+        }
+      ],
+      "projects": [
+        "Collaborated with developers to lead the redesign of the project website which resulted in a 40% increase in user engagement."
+      ]
+    }
+  }
+}
